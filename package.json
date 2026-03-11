@@ -1,0 +1,14 @@
+{
+  "name": "socialedger",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "cd frontend && npm install && npm run build",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "cors": "^2.8.5",
+    "next": "14.2.0"
+  }
+}
